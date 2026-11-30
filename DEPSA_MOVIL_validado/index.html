@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#071D49">
+<title>Despensa Peruana S.A.</title>
+<link rel="icon" href="img/logo.png">
+<link href="vendor/poppins/poppins.css" rel="stylesheet">
+<link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+<link href="vendor/icons/bootstrap-icons.min.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<link href="css/analytics.css" rel="stylesheet">
+</head>
+<body>
+<div class="stage">
+  <div class="phone" id="phone">
+    <div class="top">
+      <div class="sb"><b>9:41</b><span><i class="bi bi-reception-4"></i> <i class="bi bi-wifi"></i> <i class="bi bi-battery-full"></i></span></div>
+      <header class="hdr">
+        <button id="hl" aria-label="Menú o volver"></button>
+        <img src="img/logo.png" alt="Despensa Peruana S.A.">
+        <button id="hr" aria-label="Notificaciones"><i class="bi bi-bell"></i></button>
+      </header>
+      <svg class="wv" viewBox="0 0 400 24" preserveAspectRatio="none"><path d="M0 24V12C60 2 120 2 200 12S340 22 400 8V24z" fill="#6198D9"/><path d="M0 24V17C70 8 130 8 200 17S330 24 400 14V24z" fill="#fff"/></svg>
+    </div>
+    <main id="screen"></main>
+    <nav class="tabs">
+      <button data-t="home"><i class="bi bi-house-fill"></i>Inicio</button>
+      <button data-t="productos"><i class="bi bi-box-seam"></i>Productos</button>
+      <button data-t="pedidos"><i class="bi bi-clipboard-check"></i>Pedidos</button>
+      <button data-t="perfil"><i class="bi bi-person"></i>Perfil</button>
+    </nav>
+    <div class="drawer" id="drawer"><div class="dr-box">
+      <img src="img/logo.png" alt="">
+      <button data-go="clientes"><i class="bi bi-people-fill"></i>Clientes</button>
+      <button data-go="vendedores"><i class="bi bi-person-badge-fill"></i>Vendedores</button>
+      <button data-go="productos"><i class="bi bi-box-seam"></i>Productos</button>
+      <button data-go="compra"><i class="bi bi-cart-fill"></i>Compras</button>
+      <button data-go="pedidos"><i class="bi bi-clipboard-check"></i>Pedidos</button>
+      <button data-go="analitica"><i class="bi bi-graph-up-arrow"></i>Analítica web</button>
+      <button data-go="nosotros"><i class="bi bi-info-circle"></i>Quiénes somos</button>
+      <button id="out"><i class="bi bi-box-arrow-left"></i>Cerrar sesión</button>
+    </div><div class="dr-bg" id="drbg"></div></div>
+    <div class="tst" id="tst"></div>
+  </div>
+</div>
+<script src="vendor/xlsx/xlsx.full.min.js"></script>
+<script>/* Para enviar también a Google Analytics 4, escribe tu ID: gaId:"G-XXXXXXXXXX" */window.DEPSA_ANALYTICS={gaId:""};</script>
+<script src="js/analytics.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

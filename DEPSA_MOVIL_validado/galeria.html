@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Despensa Peruana – Interfaces</title>
+<link href="vendor/bootstrap/bootstrap.min.css" rel="stylesheet">
+<style>body{background:#fff;padding:24px 16px}.cell{width:100%;overflow:hidden;filter:drop-shadow(0 12px 20px rgba(7,29,73,.25))}.fr{width:390px;height:810px;border:0;display:block;transform-origin:0 0}</style></head>
+<body><div class="container-fluid"><div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-5 g-4" id="g"></div></div>
+<script>
+['login','home','clientes','cliente','vendedor','productos','compra','crear','confirmar','pedidos','analitica'].forEach(s=>g.insertAdjacentHTML('beforeend',`<div class="col"><div class="cell"><iframe class="fr" src="index.html?demo=${s}" title="${s}"></iframe></div></div>`));
+const fit=()=>document.querySelectorAll('.cell').forEach(c=>{const k=c.clientWidth/390;c.firstElementChild.style.transform=`scale(${k})`;c.style.height=810*k+'px'});
+addEventListener('resize',fit);fit();
+</script></body></html>
